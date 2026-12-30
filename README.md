@@ -1,3 +1,5 @@
+![Omegese banner](omegese-x-banner.png)
+
 # Omegese
 
 Omegese is an AI-writer program language. See the [language specification](docs/one_layer/OMEGESE.md).
